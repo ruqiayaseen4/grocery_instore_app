@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "573529952777",
+    "project_id": "bint-e-yaseen-grocery-store",
+    "storage_bucket": "bint-e-yaseen-grocery-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573529952777:android:4ae7d8e608c50f89769ed8",
+        "android_client_info": {
+          "package_name": "com.binteyaseen.grocery.grocery_instore_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "573529952777-phrj937jahfstqlmp5a5t7r0o44vs3h6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoh_pF5o-ii2HvkPfwSHBDDFOkQfNRf-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "573529952777-phrj937jahfstqlmp5a5t7r0o44vs3h6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
